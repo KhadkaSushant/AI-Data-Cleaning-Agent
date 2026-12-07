@@ -1,0 +1,26 @@
+customer_id,full_name,email,age,country,salary,join_date,is_active,department
+1001,Alice Johnson,alice.johnson@example.com,30,USA,"$50,000",2021-03-15,Yes,Sales
+1002,bob smith,BOB.SMITH@EXAMPLE.COM,,U.S.A,"60,000",15/04/2021,true,marketing
+1003,CAROL WHITE,carol.white@example.com,45,usa,,2020-07-22,No,Engineering
+1004,David Lee,david.lee@example,28,United States,"$72,500",2022-01-10,Y,engineering
+1005,Eva Green,eva.green@example.com,,UK,48000,03-02-2022,1,HR
+1006,Frank Miller,frank.miller@example.com,52,United Kingdom,"£55,000",2019/11/05,0,Sales
+1007,Grace Kim,grace.kim@example.com,34,South Korea,,2021-08-30,TRUE,Marketing
+1008,Henry Adams,henry.adams@example.com,999,Canada,"$61,000",2023-02-14,false,Engineering
+1009,Ivy Chen,ivy.chen@example.com,29,china,58000,2022-06-01,Yes,Finance
+1010,Jack Brown,jack.brown@example.com,41,CANADA,"$1,000,000",2020-12-12,No,Sales
+1011,Karen Davis,karen.davis@example.com,-5,U.S.,"$49,500",2021-09-09,Yes,HR
+1012,Leo Martin,,38,Germany,"€65,000",2022-04-18,No,Engineering
+1013,Mia Wilson,mia.wilson@example.com,26,germany,52000,2023-05-20,Yes,Finance
+1014,Noah Taylor,noah.taylor@example.com,,India,"₹45,000",2021-10-03,Yes,Sales
+1015,Olivia Moore,olivia.moore@example.com,33,india,47000,not available,Yes,Marketing
+1016,Paul Clark,paul.clark@example.com,47,Australia,"$68,000",2018-02-27,No,Sales
+1017,Quinn Lewis,quinn.lewis@example.com,31,AUSTRALIA,66000,2020-09-15,Yes,engineering
+1018,Rose Walker,rose.walker@example.com,,France,"€58,500",2022-11-11,TRUE,HR
+1019,Sam Hall,sam.hall@example.com,36,france,59000,2021-01-25,false,Finance
+1020,Tina Young,tina.young@example.com,29,U.S.A,"$53,000",2023-03-03,Yes,Sales
+1021,Uma King,uma.king@example.com,44,USA,,2019-06-17,No,Marketing
+1022,Victor Wright,victor.wright@example.com,200,uk,"£62,000",2020-04-04,Yes,Engineering
+1023,Wendy Scott,wendy.scott@example.com,39,UNITED KINGDOM,57000,2021-12-01,Y,HR
+1024,Xavier Hill,xavier.hill@example.com,27,Canada,"$54,000",2022-08-08,N,Finance
+1025,Yara Green,yara.green@example.com,35,China,"¥60,000",2023-01-19,Yes,Sales

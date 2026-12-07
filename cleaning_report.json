@@ -1,0 +1,72 @@
+{
+  "input_shape": [
+    26,
+    9
+  ],
+  "output_shape": [
+    25,
+    9
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "summary": "Heuristic cleaning plan",
+      "results": [
+        {
+          "op": "strip_whitespace",
+          "params": {},
+          "status": "ok",
+          "message": "Trimmed/collapsed whitespace in 4 cells",
+          "reason": "Trim stray spaces"
+        },
+        {
+          "op": "replace_null_tokens",
+          "params": {},
+          "status": "ok",
+          "message": "Converted 2 placeholder strings to NaN",
+          "reason": "Standardize missing markers"
+        },
+        {
+          "op": "drop_duplicates",
+          "params": {},
+          "status": "ok",
+          "message": "Removed 1 duplicate rows",
+          "reason": "Remove exact duplicates"
+        },
+        {
+          "op": "fill_missing",
+          "params": {
+            "columns": [
+              "Is Active"
+            ],
+            "strategy": "mode"
+          },
+          "status": "ok",
+          "message": "Filled missing values in ['Is Active'] using mode",
+          "reason": "Impute categorical 'Is Active'"
+        },
+        {
+          "op": "fill_missing",
+          "params": {
+            "columns": [
+              "Department"
+            ],
+            "strategy": "mode"
+          },
+          "status": "ok",
+          "message": "Filled missing values in ['Department'] using mode",
+          "reason": "Impute categorical 'Department'"
+        },
+        {
+          "op": "rename_columns",
+          "params": {
+            "style": "snake_case"
+          },
+          "status": "ok",
+          "message": "Renamed columns",
+          "reason": "Consistent column names"
+        }
+      ]
+    }
+  ]
+}
